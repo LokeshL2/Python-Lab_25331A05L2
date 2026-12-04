@@ -1,0 +1,20 @@
+
+# Program to demonstrate type conversion
+
+a = 10
+b = 20.5
+c = "100"
+
+# Converting data types
+print("Integer to float:", float(a))
+print("Float to integer:", int(b))
+print("String to integer:", int(c))
+print("Integer to string:", str(a))
+print("Integer to complex:", complex(a))
+
+# Output:
+# Integer to float: 10.0
+# Float to integer: 20
+# String to integer: 100
+# Integer to string: 10
+# Integer to complex: (10+0j)
